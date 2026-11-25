@@ -7,6 +7,8 @@ name = "netproof"
 version = "0.1.0"
 description = "Network anomaly detection with blockchain-verifiable reports"
 requires-python = ">=3.12"
+license = { file = "LICENSE" }
+readme = "README.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]
