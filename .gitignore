@@ -1,0 +1,30 @@
+# Data and models (root only, so src/**/models stays tracked)
+/data/
+/models/
+*.pcap
+*.pcapng
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Node / Hardhat
+node_modules/
+/dashboard/dist/
+/contracts/artifacts/
+/contracts/cache/
+coverage/
+
+# Local tools and database
+/.tools/
+*.egg-info/
+.hypothesis/

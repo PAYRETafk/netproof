@@ -1,0 +1,298 @@
+{
+  "zip_sha256": "97fdb91d339e2d8cf5627f981b831e5e7e400b981c58181c451a38fd03c48883",
+  "rows": 2099976,
+  "rows_per_day": {
+    "friday": 547557,
+    "wednesday": 496641,
+    "monday": 371624,
+    "thursday": 362076,
+    "tuesday": 322078
+  },
+  "attempted_rows": 11979,
+  "labels_total": {
+    "BENIGN": 1582566,
+    "Portscan": 159066,
+    "DoS Hulk": 158468,
+    "DDoS": 95144,
+    "Infiltration - Portscan": 71767,
+    "DoS GoldenEye": 7567,
+    "Botnet - Attempted": 4067,
+    "FTP-Patator": 3972,
+    "DoS Slowloris": 3859,
+    "DoS Slowhttptest - Attempted": 3368,
+    "SSH-Patator": 2961,
+    "DoS Slowloris - Attempted": 1847,
+    "DoS Slowhttptest": 1740,
+    "Web Attack - Brute Force - Attempted": 1292,
+    "Botnet": 736,
+    "Web Attack - XSS - Attempted": 655,
+    "DoS Hulk - Attempted": 581,
+    "DoS GoldenEye - Attempted": 80,
+    "Web Attack - Brute Force": 73,
+    "Infiltration - Attempted": 45,
+    "Infiltration": 36,
+    "SSH-Patator - Attempted": 27,
+    "Web Attack - XSS": 18,
+    "Web Attack - SQL Injection": 13,
+    "FTP-Patator - Attempted": 12,
+    "Heartbleed": 11,
+    "Web Attack - SQL Injection - Attempted": 5
+  },
+  "per_label": [
+    {
+      "day": "friday",
+      "label": "BENIGN",
+      "flows": 288544,
+      "first": "2017-07-07 11:59:50.315195",
+      "last": "2017-07-07 20:02:40.977798",
+      "src_ips": 27
+    },
+    {
+      "day": "friday",
+      "label": "Botnet",
+      "flows": 736,
+      "first": "2017-07-07 13:04:13.990571",
+      "last": "2017-07-07 14:02:02.808963",
+      "src_ips": 5
+    },
+    {
+      "day": "friday",
+      "label": "Botnet - Attempted",
+      "flows": 4067,
+      "first": "2017-07-07 14:03:14.356593",
+      "last": "2017-07-07 20:01:12.727507",
+      "src_ips": 5
+    },
+    {
+      "day": "friday",
+      "label": "DDoS",
+      "flows": 95144,
+      "first": "2017-07-07 18:56:31.796937",
+      "last": "2017-07-07 19:16:10.645771",
+      "src_ips": 1
+    },
+    {
+      "day": "friday",
+      "label": "Portscan",
+      "flows": 159066,
+      "first": "2017-07-07 16:55:32.117090",
+      "last": "2017-07-07 18:23:53.256235",
+      "src_ips": 1
+    },
+    {
+      "day": "monday",
+      "label": "BENIGN",
+      "flows": 371624,
+      "first": "2017-07-03 11:55:58.598308",
+      "last": "2017-07-03 20:01:34.352593",
+      "src_ips": 90
+    },
+    {
+      "day": "thursday",
+      "label": "BENIGN",
+      "flows": 288172,
+      "first": "2017-07-06 11:59:00.490140",
+      "last": "2017-07-06 20:04:36.513760",
+      "src_ips": 35
+    },
+    {
+      "day": "thursday",
+      "label": "Infiltration",
+      "flows": 36,
+      "first": "2017-07-06 17:19:02.547210",
+      "last": "2017-07-06 18:44:24.375292",
+      "src_ips": 2
+    },
+    {
+      "day": "thursday",
+      "label": "Infiltration - Attempted",
+      "flows": 45,
+      "first": "2017-07-06 17:13:48.830533",
+      "last": "2017-07-06 20:02:18.410785",
+      "src_ips": 3
+    },
+    {
+      "day": "thursday",
+      "label": "Infiltration - Portscan",
+      "flows": 71767,
+      "first": "2017-07-06 17:00:31.706755",
+      "last": "2017-07-06 18:46:04.331747",
+      "src_ips": 2
+    },
+    {
+      "day": "thursday",
+      "label": "Web Attack - Brute Force",
+      "flows": 73,
+      "first": "2017-07-06 12:19:27.660566",
+      "last": "2017-07-06 12:59:41.197757",
+      "src_ips": 1
+    },
+    {
+      "day": "thursday",
+      "label": "Web Attack - Brute Force - Attempted",
+      "flows": 1292,
+      "first": "2017-07-06 12:15:54.880049",
+      "last": "2017-07-06 13:00:10.400480",
+      "src_ips": 1
+    },
+    {
+      "day": "thursday",
+      "label": "Web Attack - SQL Injection",
+      "flows": 13,
+      "first": "2017-07-06 13:35:45.732950",
+      "last": "2017-07-06 13:42:50.310628",
+      "src_ips": 1
+    },
+    {
+      "day": "thursday",
+      "label": "Web Attack - SQL Injection - Attempted",
+      "flows": 5,
+      "first": "2017-07-06 13:35:27.852814",
+      "last": "2017-07-06 13:35:45.720612",
+      "src_ips": 1
+    },
+    {
+      "day": "thursday",
+      "label": "Web Attack - XSS",
+      "flows": 18,
+      "first": "2017-07-06 13:16:16.603214",
+      "last": "2017-07-06 13:34:28.136241",
+      "src_ips": 1
+    },
+    {
+      "day": "thursday",
+      "label": "Web Attack - XSS - Attempted",
+      "flows": 655,
+      "first": "2017-07-06 13:15:35.283859",
+      "last": "2017-07-06 13:35:21.109336",
+      "src_ips": 1
+    },
+    {
+      "day": "tuesday",
+      "label": "BENIGN",
+      "flows": 315106,
+      "first": "2017-07-04 11:53:44.398274",
+      "last": "2017-07-04 20:00:30.041663",
+      "src_ips": 113
+    },
+    {
+      "day": "tuesday",
+      "label": "FTP-Patator",
+      "flows": 3972,
+      "first": "2017-07-04 12:19:20.152476",
+      "last": "2017-07-04 13:20:13.627945",
+      "src_ips": 1
+    },
+    {
+      "day": "tuesday",
+      "label": "FTP-Patator - Attempted",
+      "flows": 12,
+      "first": "2017-07-04 12:17:52.838272",
+      "last": "2017-07-04 12:24:34.048803",
+      "src_ips": 1
+    },
+    {
+      "day": "tuesday",
+      "label": "SSH-Patator",
+      "flows": 2961,
+      "first": "2017-07-04 17:09:01.049616",
+      "last": "2017-07-04 19:04:15.353690",
+      "src_ips": 1
+    },
+    {
+      "day": "tuesday",
+      "label": "SSH-Patator - Attempted",
+      "flows": 27,
+      "first": "2017-07-04 17:30:10.220179",
+      "last": "2017-07-04 18:09:06.297231",
+      "src_ips": 1
+    },
+    {
+      "day": "wednesday",
+      "label": "BENIGN",
+      "flows": 319120,
+      "first": "2017-07-05 11:42:42.084372",
+      "last": "2017-07-05 20:10:14.557249",
+      "src_ips": 25
+    },
+    {
+      "day": "wednesday",
+      "label": "DoS GoldenEye",
+      "flows": 7567,
+      "first": "2017-07-05 14:10:03.231753",
+      "last": "2017-07-05 14:19:49.515445",
+      "src_ips": 1
+    },
+    {
+      "day": "wednesday",
+      "label": "DoS GoldenEye - Attempted",
+      "flows": 80,
+      "first": "2017-07-05 14:10:03.272375",
+      "last": "2017-07-05 14:11:34.247394",
+      "src_ips": 1
+    },
+    {
+      "day": "wednesday",
+      "label": "DoS Hulk",
+      "flows": 158468,
+      "first": "2017-07-05 13:43:23.194704",
+      "last": "2017-07-05 14:01:34.512067",
+      "src_ips": 1
+    },
+    {
+      "day": "wednesday",
+      "label": "DoS Hulk - Attempted",
+      "flows": 581,
+      "first": "2017-07-05 13:44:26.848472",
+      "last": "2017-07-05 14:07:21.326171",
+      "src_ips": 1
+    },
+    {
+      "day": "wednesday",
+      "label": "DoS Slowhttptest",
+      "flows": 1740,
+      "first": "2017-07-05 13:15:37.936810",
+      "last": "2017-07-05 13:35:18.764958",
+      "src_ips": 1
+    },
+    {
+      "day": "wednesday",
+      "label": "DoS Slowhttptest - Attempted",
+      "flows": 3368,
+      "first": "2017-07-05 13:15:38.709208",
+      "last": "2017-07-05 13:37:49.330190",
+      "src_ips": 1
+    },
+    {
+      "day": "wednesday",
+      "label": "DoS Slowloris",
+      "flows": 3859,
+      "first": "2017-07-05 12:48:54.539220",
+      "last": "2017-07-05 13:10:11.354291",
+      "src_ips": 1
+    },
+    {
+      "day": "wednesday",
+      "label": "DoS Slowloris - Attempted",
+      "flows": 1847,
+      "first": "2017-07-05 12:48:46.211817",
+      "last": "2017-07-05 13:10:34.560235",
+      "src_ips": 1
+    },
+    {
+      "day": "wednesday",
+      "label": "Heartbleed",
+      "flows": 11,
+      "first": "2017-07-05 18:12:15.650811",
+      "last": "2017-07-05 18:32:18.242051",
+      "src_ips": 1
+    }
+  ],
+  "nan_cells": 0,
+  "inf_cells": 10,
+  "negative_cells_by_feature": {},
+  "constant_features": [],
+  "duplicate_rows_all_columns": 0,
+  "duplicate_rows_features_only": 387467,
+  "attack_dup_rows_features_only": 227269
+}

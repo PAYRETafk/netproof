@@ -1,0 +1,145 @@
+[
+ {
+  "scenario": "no tampering",
+  "expected": false,
+  "detected": false,
+  "failures": {},
+  "notes": [],
+  "seconds": 6.58,
+  "reports": 3042
+ },
+ {
+  "scenario": "triage status changed (legitimate)",
+  "expected": false,
+  "detected": false,
+  "failures": {},
+  "notes": [],
+  "seconds": 6.87,
+  "reports": 3042
+ },
+ {
+  "scenario": "severity in report changed",
+  "expected": true,
+  "detected": true,
+  "failures": {
+   "modified": 1
+  },
+  "notes": [],
+  "seconds": 14.34,
+  "reports": 3042
+ },
+ {
+  "scenario": "same, stored hash recomputed",
+  "expected": true,
+  "detected": true,
+  "failures": {
+   "batch_mismatch": 540
+  },
+  "notes": [],
+  "seconds": 18.63,
+  "reports": 3042
+ },
+ {
+  "scenario": "alert count in summary changed, hash recomputed",
+  "expected": true,
+  "detected": true,
+  "failures": {
+   "batch_mismatch": 540
+  },
+  "notes": [],
+  "seconds": 10.76,
+  "reports": 3042
+ },
+ {
+  "scenario": "one report and its alert deleted",
+  "expected": true,
+  "detected": true,
+  "failures": {
+   "missing": 1,
+   "batch_mismatch": 539
+  },
+  "notes": [],
+  "seconds": 13.94,
+  "reports": 3042
+ },
+ {
+  "scenario": "report deleted and the next renumbered",
+  "expected": true,
+  "detected": true,
+  "failures": {
+   "modified": 1,
+   "missing": 1,
+   "batch_mismatch": 538
+  },
+  "notes": [],
+  "seconds": 13.55,
+  "reports": 3042
+ },
+ {
+  "scenario": "two reports swapped",
+  "expected": true,
+  "detected": true,
+  "failures": {
+   "modified": 2,
+   "batch_mismatch": 538
+  },
+  "notes": [],
+  "seconds": 11.45,
+  "reports": 3042
+ },
+ {
+  "scenario": "alert row: source IP changed",
+  "expected": true,
+  "detected": true,
+  "failures": {
+   "row_mismatch": 1
+  },
+  "notes": [],
+  "seconds": 14.55,
+  "reports": 3042
+ },
+ {
+  "scenario": "alert row: feature changed",
+  "expected": true,
+  "detected": true,
+  "failures": {
+   "row_mismatch": 1
+  },
+  "notes": [],
+  "seconds": 10.91,
+  "reports": 3042
+ },
+ {
+  "scenario": "alert row deleted, report kept",
+  "expected": true,
+  "detected": true,
+  "failures": {
+   "row_mismatch": 1
+  },
+  "notes": [],
+  "seconds": 7.11,
+  "reports": 3042
+ },
+ {
+  "scenario": "forged report appended",
+  "expected": true,
+  "detected": true,
+  "failures": {},
+  "notes": [
+   "gap in the unanchored reports"
+  ],
+  "seconds": 6.79,
+  "reports": 3043
+ },
+ {
+  "scenario": "all reports deleted",
+  "expected": true,
+  "detected": true,
+  "failures": {
+   "missing": 3042
+  },
+  "notes": [],
+  "seconds": 3.98,
+  "reports": 3042
+ }
+]

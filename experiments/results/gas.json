@@ -1,0 +1,46 @@
+{
+ "deploy": {
+  "naive": 231441,
+  "merkle": 713595
+ },
+ "naive_first": 50977,
+ "naive_per_report": 50975.77551020408,
+ "merkle": [
+  {
+   "count": 1,
+   "gas": 99064,
+   "first_batch": true,
+   "gas_per_report": 99064
+  },
+  {
+   "count": 1,
+   "gas": 81964,
+   "first_batch": false,
+   "gas_per_report": 81964
+  },
+  {
+   "count": 10,
+   "gas": 81964,
+   "first_batch": false,
+   "gas_per_report": 8196.4
+  },
+  {
+   "count": 100,
+   "gas": 81964,
+   "first_batch": false,
+   "gas_per_report": 819.64
+  },
+  {
+   "count": 1000,
+   "gas": 81964,
+   "first_batch": false,
+   "gas_per_report": 81.964
+  },
+  {
+   "count": 1024,
+   "gas": 81976,
+   "first_batch": false,
+   "gas_per_report": 80.0546875
+  }
+ ]
+}

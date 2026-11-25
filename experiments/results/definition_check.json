@@ -1,0 +1,56 @@
+{
+ "rows": 2099976,
+ "fwd_len_std_sample_ddof1": {
+  "rows_tested": 33233,
+  "agree": 1.0
+ },
+ "fwd_len_std_population_ddof0": {
+  "rows_tested": 33233,
+  "agree": 0.0
+ },
+ "fwd_len_mean": {
+  "rows_tested": 2099943,
+  "agree": 1.0
+ },
+ "pkt_len_mean_over_all_packets": {
+  "rows_tested": 2099976,
+  "agree": 1.0
+ },
+ "pkt_len_min_is_min_of_directions": {
+  "rows_tested": 2099976,
+  "agree": 0.9999976190204078
+ },
+ "flow_pkts_s": {
+  "rows_tested": 2099971,
+  "agree": 1.0
+ },
+ "flow_bytes_s": {
+  "rows_tested": 2099971,
+  "agree": 1.0
+ },
+ "flow_iat_mean": {
+  "rows_tested": 2099971,
+  "agree": 1.0
+ },
+ "rst_count_is_sum_of_directions": {
+  "rows_tested": 2099976,
+  "agree": 0.9988557012080138
+ },
+ "psh_count_is_sum_of_directions": {
+  "rows_tested": 2099976,
+  "agree": 1.0
+ },
+ "rows_without_forward_packets": 33,
+ "max_duration_s": 119.999998,
+ "zero_duration_rows": 5,
+ "zero_duration_nonfinite_rate": 5,
+ "act_data_gt_fwd_pkts": 0,
+ "single_fwd_packet_with_payload_act_data": {
+  "0": 271760,
+  "1": 103
+ },
+ "all_fwd_have_payload_pkts_minus_act_data": {
+  "1": 732240,
+  "0": 75
+ }
+}

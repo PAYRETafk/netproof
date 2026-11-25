@@ -1,0 +1,52 @@
+name: CI
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: contracts } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npx hardhat test --coverage
+
+  dashboard:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: dashboard } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env: { POSTGRES_USER: netproof, POSTGRES_PASSWORD: ci-only, POSTGRES_DB: netproof_test }
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      NETPROOF_DATABASE_URL: postgresql+psycopg://netproof:ci-only@127.0.0.1:5432/netproof_test
+      NETPROOF_TEST_DATABASE_URL: postgresql+psycopg://netproof:ci-only@127.0.0.1:5432/netproof_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: grep -viE '^(pywin32|colorama|pyreadline)' requirements.txt > req-linux.txt && pip install -r req-linux.txt && pip install --no-deps -e .
+      - run: npm ci && npx hardhat build
+        working-directory: contracts
+      - run: ruff check src tests experiments
+      - run: pytest --cov=netproof

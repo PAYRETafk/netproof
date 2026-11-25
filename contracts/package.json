@@ -1,0 +1,24 @@
+{
+  "name": "netproof-contracts",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test",
+    "coverage": "hardhat test --coverage",
+    "node": "hardhat node",
+    "gas": "hardhat run scripts/gas.ts",
+    "export-abi": "node scripts/export-abi.mjs"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^4.0.0",
+    "@types/chai": "^5.2.3",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.20.7",
+    "hardhat": "^3.22.0",
+    "typescript": "^7.0.2"
+  }
+}
